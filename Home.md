@@ -1,23 +1,16 @@
 # Шпаргалка по наиболее частым командам в ОС Linux 
+> Она нужна в первую очередь автору, как большой конспект, к которому можно будет обратиться, если что-то забыл, или узнал и нужно срочно записать. 
 
-## Общие команды
-- [Если потерялся в терминале Linux](/linux_general.md#где-я)
-- [Как и что делать с файлами](/linux_general.md#команды-взаимодействия-с-файлами)
+# Терминал 
+## [> Общие команды](/linux_general.md)
+## [> Manjaro](/distro_separation/manjaro.md)
 
-<hr>
+## [> Ubuntu](/distro_separation/ubuntu.md)
 
-## Инструменты 
-### Python
-- [Как создавать venv для проекта Python](/tools/python.md#виртуальное-окружения-проекта-python)
-- [Работа с пакетными менеджером pip](/tools/python.md#команды-пакетного-менeджера-pip)
+# Инструменты 
 
+### [> VIM](/tools/vim.md)
+### [> Python](/tools/python.md)
+### [> Git](/tools/git.md)
+### [> Docker](/tools/docker.md)
 
-### Git
-
-- [Работа с git](/tools/git.md)
-
-
-<hr>
-
-## Полезные ссылки
-- [Шпора для Manjaro](https://wiki.manjaro.org/index.php/CheatSheet)
