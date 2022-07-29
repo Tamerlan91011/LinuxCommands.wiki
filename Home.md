@@ -2,15 +2,15 @@
 > Она нужна в первую очередь автору, как большой конспект, к которому можно будет обратиться, если что-то забыл, или узнал и нужно срочно записать. 
 
 # Терминал 
-## [> Общие команды](/linux_general.md)
-## [> Manjaro](/distro_separation/manjaro.md)
+## [> Общие команды](/Tamerlan91011/LinuxCommands/wiki/linux_general)
+## [> Manjaro](/Tamerlan91011/LinuxCommands/wiki/manjaro)
 
-## [> Ubuntu](/distro_separation/ubuntu.md)
+## [> Ubuntu](/Tamerlan91011/LinuxCommands/wiki/ubuntu)
 
 # Инструменты 
 
-### [> VIM](/tools/vim.md)
-### [> Python](/tools/python.md)
-### [> Git](/tools/git.md)
-### [> Docker](/tools/docker.md)
+## [> VIM](/Tamerlan91011/LinuxCommands/wiki/vim)
+## [> Python](/Tamerlan91011/LinuxCommands/wiki/python)
+## [> Git](/Tamerlan91011/LinuxCommands/wiki/git)
+## [> Docker](/Tamerlan91011/LinuxCommands/wiki/docker)
 
